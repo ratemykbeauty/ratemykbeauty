@@ -631,7 +631,7 @@
 
     const { data, error } = await db
       .from('reviews')
-      .select('*')
+      .select('*, review_likes(count)')
       .order('created_at', { ascending: false })
       .limit(1000);
 
@@ -750,7 +750,7 @@
               <span class="review-product">${r.product_name}</span>
             </div>
             <div style="display:flex;align-items:center;gap:12px;">
-              <button data-likes="${r.likes || 0}" onclick="toggleLike('${r.id}', '${r.reviewer_name}', this)" style="background:none;border:none;cursor:pointer;font-size:13px;color:var(--text-faint);padding:0;font-family:var(--font-sans);">♡ ${r.likes || 0}</button>
+              <button data-likes="${r.review_likes?.[0]?.count || 0}" onclick="toggleLike('${r.id}', '${r.reviewer_name}', this)" style="background:none;border:none;cursor:pointer;font-size:13px;color:var(--text-faint);padding:0;font-family:var(--font-sans);">♡ ${r.review_likes?.[0]?.count || 0}</button>
               <div class="review-date">${formatDate(r.created_at)}</div>
             </div>
           </div>
@@ -794,13 +794,6 @@
 
   async function toggleLike(reviewId, authorName, btn) {
     const fp = getFingerprint();
-    const reviewerName = document.getElementById('reviewerName')?.value || '';
-
-    // 자기 리뷰에 좋아요 불가 (이름 기반)
-    if (authorName === reviewerName) {
-      alert("You can't like your own review!");
-      return;
-    }
 
     // 이미 좋아요 했는지 확인
     const { data: existing } = await db
@@ -810,27 +803,25 @@
       .eq('user_fingerprint', fp)
       .maybeSingle();
 
-    // 현재 DB likes 값 먼저 가져오기
-    const { data: reviewData } = await db.from('reviews').select('likes').eq('id', reviewId).single();
-    const currentLikes = Math.max(0, parseInt(reviewData?.likes) || 0);
-
     if (existing) {
       // 좋아요 취소
       await db.from('review_likes').delete().eq('review_id', reviewId).eq('user_fingerprint', fp);
-      const newLikes = Math.max(0, currentLikes - 1);
-      await db.from('reviews').update({ likes: newLikes }).eq('id', reviewId);
-      btn.dataset.likes = newLikes;
-      btn.innerHTML = `♡ ${newLikes}`;
       btn.style.color = 'var(--text-faint)';
     } else {
       // 좋아요 추가
       await db.from('review_likes').insert([{ review_id: reviewId, user_fingerprint: fp }]);
-      const newLikes = currentLikes + 1;
-      await db.from('reviews').update({ likes: newLikes }).eq('id', reviewId);
-      btn.dataset.likes = newLikes;
-      btn.innerHTML = `♥ ${newLikes}`;
       btn.style.color = 'var(--pink)';
     }
+
+    // review_likes 테이블에서 직접 카운트
+    const { count } = await db
+      .from('review_likes')
+      .select('*', { count: 'exact', head: true })
+      .eq('review_id', reviewId);
+
+    const newLikes = count || 0;
+    btn.dataset.likes = newLikes;
+    btn.innerHTML = existing ? `♡ ${newLikes}` : `♥ ${newLikes}`;
   }
 
   // 실시간 구독 — 새 리뷰 즉시 반영
