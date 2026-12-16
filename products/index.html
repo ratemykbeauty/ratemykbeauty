@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K-Beauty Product Catalog — Receipt-Verified Reviews | ratemykbeauty.com</title>
+<meta name="description" content="Browse 48 top Korean skincare products across COSRX, Beauty of Joseon, Torriden, Aestura, Illiyoon, Anua, Round Lab, and Skin1004 with purchase-verified reviews.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ratemykbeauty.com/products">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ratemykbeauty.com/products">
+<meta property="og:title" content="K-Beauty Product Catalog — Receipt-Verified Reviews | ratemykbeauty.com">
+<meta property="og:description" content="Browse 48 top Korean skincare products across COSRX, Beauty of Joseon, Torriden, Aestura, Illiyoon, Anua, Round Lab, and Skin1004 with purchase-verified reviews.">
+<meta property="og:image" content="https://ratemykbeauty.com/og-image.png">
+<meta property="og:site_name" content="ratemykbeauty.com">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://ratemykbeauty.com/products">
+<meta name="twitter:title" content="K-Beauty Product Catalog — Receipt-Verified Reviews | ratemykbeauty.com">
+<meta name="twitter:description" content="Browse 48 top Korean skincare products across COSRX, Beauty of Joseon, Torriden, Aestura, Illiyoon, Anua, Round Lab, and Skin1004 with purchase-verified reviews.">
+<meta name="twitter:image" content="https://ratemykbeauty.com/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "K-Beauty Product Catalog — ratemykbeauty.com",
+  "url": "https://ratemykbeauty.com/products",
+  "description": "Browse 48 curated Korean skincare products with receipt-verified buyer reviews, ingredients, and authentic retailer links."
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCC20Y550X"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCC20Y550X');
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body data-page="catalog">
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="/" class="logo">rate<em>my</em>kbeauty<em>.</em>com</a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="/products" class="active">Catalog</a></li>
+        <li><a href="/best/oily-skin" class="">By Skin Type</a></li>
+        <li><a href="/#reviews">Reviews</a></li>
+        <li><a href="/#how">How it works</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="btn btn-primary" data-open-review>Write a review ↗</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="product-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a> <span>/</span> <span>Product Catalog</span></div>
+      <div class="section-label">Curated K-Beauty Directory</div>
+      <h1 style="font-family:var(--font-serif);font-size:clamp(32px,5vw,48px);color:var(--pink-deep);line-height:1.1;margin-bottom:12px;">Explore Verified K-Beauty Products</h1>
+      <p style="color:var(--text-muted);max-width:600px;margin-bottom:24px;">Compare viral TikTok favorites and Olive Young #1 bestsellers with key ingredients, skin-type suitability, authentic purchase links, and receipt-verified reviews.</p>
+
+      <div class="filters-bar" style="grid-template-columns:1.5fr 1fr 1fr;margin-bottom:18px;">
+        <input type="search" id="catalogSearch" class="form-input" placeholder="Search by product, brand, or ingredient (e.g. ceramide, rice, snail)...">
+        <select id="catalogBrand" class="form-select" aria-label="Filter by brand">
+          <option value="">All brands</option>
+        </select>
+        <select id="catalogSort" class="form-select" aria-label="Sort products">
+          <option value="reviewed">Sort: Most Reviewed</option>
+          <option value="rating">Sort: Highest Rated</option>
+          <option value="az">Sort: A–Z</option>
+        </select>
+      </div>
+
+      <div class="filter-tabs" id="catalogCategoryTabs" role="tablist">
+        <button type="button" class="tab-btn active" data-category="All">All</button>
+        <button type="button" class="tab-btn" data-category="Sunscreen">Sunscreen</button>
+        <button type="button" class="tab-btn" data-category="Serum & Essence">Serum &amp; Essence</button>
+        <button type="button" class="tab-btn" data-category="Moisturizer">Moisturizer</button>
+        <button type="button" class="tab-btn" data-category="Cleanser">Cleanser</button>
+        <button type="button" class="tab-btn" data-category="Toner & Pad">Toner &amp; Pad</button>
+        <button type="button" class="tab-btn" data-category="Mask & Lip">Mask &amp; Lip</button>
+      </div>
+      <div id="catalogCountLabel" style="font-size:13px;color:var(--text-muted);">Showing 48 curated K-Beauty products</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="products-grid" id="catalogDirectoryGrid">
+        
+          <a class="product-card" href="/products/aestura-atobarrier365-gentle-foaming-cleanser">
+            <div class="product-card-top">
+              <span class="product-brand">Aestura</span>
+              <span class="viral-tag">Derm Favorite</span>
+            </div>
+            <div class="product-name">Atobarrier365 Gentle Foaming Cleanser</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$18–$24</span></div>
+            <div class="product-ingredients-preview">Key: Ceramide NP, Glycerin, Cholesterol</div>
+          </a>
+          <a class="product-card" href="/products/illiyoon-ceramide-ato-concentrate-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Illiyoon</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Ceramide Ato Concentrate Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$17–$25</span></div>
+            <div class="product-ingredients-preview">Key: Ceramide Skin Complex, Perilla Ocymoides Seed Extract, Squalane</div>
+          </a>
+          <a class="product-card" href="/products/torriden-dive-in-hyaluronic-acid-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Torriden</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Dive-In Low Molecular Hyaluronic Acid Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$18–$24</span></div>
+            <div class="product-ingredients-preview">Key: 5D Complex Hyaluronic Acid, D-Panthenol, Allantoin</div>
+          </a>
+          <a class="product-card" href="/products/beauty-of-joseon-relief-sun-rice-probiotics">
+            <div class="product-card-top">
+              <span class="product-brand">Beauty of Joseon</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Relief Sun: Rice + Probiotics SPF50+ PA++++</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$15–$18</span></div>
+            <div class="product-ingredients-preview">Key: 30% Rice Extract, Grain Ferment Extracts, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/cosrx-advanced-snail-96-mucin-power-essence">
+            <div class="product-card-top">
+              <span class="product-brand">COSRX</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Advanced Snail 96 Mucin Power Essence</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$16–$25</span></div>
+            <div class="product-ingredients-preview">Key: 96.3% Snail Secretion Filtrate, Sodium Hyaluronate, Panthenol</div>
+          </a>
+          <a class="product-card" href="/products/round-lab-birch-juice-moisturizing-sunscreen">
+            <div class="product-card-top">
+              <span class="product-brand">Round Lab</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Birch Juice Moisturizing Sunscreen SPF50+ PA++++</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$20–$28</span></div>
+            <div class="product-ingredients-preview">Key: Inje Birch Sap, Vita Hyaluronic Acid, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Skin1004</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Madagascar Centella Hyalu-Cica Water-Fit Sun Serum</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$14–$19</span></div>
+            <div class="product-ingredients-preview">Key: Centella Asiatica Extract, Hyaluronic Acid, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/anua-heartleaf-77-soothing-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Anua</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Heartleaf 77% Soothing Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$18–$23</span></div>
+            <div class="product-ingredients-preview">Key: 77% Houttuynia Cordata Extract, Panthenol, Betaine</div>
+          </a>
+          <a class="product-card" href="/products/anua-heartleaf-pore-control-cleansing-oil">
+            <div class="product-card-top">
+              <span class="product-brand">Anua</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Heartleaf Pore Control Cleansing Oil</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$18–$22</span></div>
+            <div class="product-ingredients-preview">Key: Heartleaf Extract, Jojoba Seed Oil, Olive Fruit Oil</div>
+          </a>
+          <a class="product-card" href="/products/anua-niacinamide-10-txa-4-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Anua</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Niacinamide 10% + TXA 4% Dark Spot Correcting Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$24</span></div>
+            <div class="product-ingredients-preview">Key: 10% Niacinamide, 4% Tranexamic Acid, 2% Arbutin</div>
+          </a>
+          <a class="product-card" href="/products/aestura-atobarrier365-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Aestura</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Atobarrier365 Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$28–$34</span></div>
+            <div class="product-ingredients-preview">Key: DermaON Ceramide Capsules, Cholesterol, Fatty Acids</div>
+          </a>
+          <a class="product-card" href="/products/skin1004-madagascar-centella-ampoule">
+            <div class="product-card-top">
+              <span class="product-brand">Skin1004</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Madagascar Centella Ampoule</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$15–$22</span></div>
+            <div class="product-ingredients-preview">Key: 100% Centella Asiatica Extract</div>
+          </a>
+          <a class="product-card" href="/products/skin1004-madagascar-centella-light-cleansing-oil">
+            <div class="product-card-top">
+              <span class="product-brand">Skin1004</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Madagascar Centella Light Cleansing Oil</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$16–$22</span></div>
+            <div class="product-ingredients-preview">Key: Centella Asiatica Extract, Sunflower Seed Oil, Jojoba Oil</div>
+          </a>
+          <a class="product-card" href="/products/laneige-lip-sleeping-mask">
+            <div class="product-card-top">
+              <span class="product-brand">Laneige</span>
+              <span class="viral-tag">Sephora Bestseller</span>
+            </div>
+            <div class="product-name">Lip Sleeping Mask</div>
+            <div class="product-meta-line"><span>Mask &amp; Lip</span><span>·</span><span>$22–$24</span></div>
+            <div class="product-ingredients-preview">Key: Berry Fruit Complex, Shea Butter, Murumuru Seed Butter</div>
+          </a>
+          <a class="product-card" href="/products/laneige-cream-skin-cerapeptide-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Laneige</span>
+              <span class="viral-tag">Sephora Bestseller</span>
+            </div>
+            <div class="product-name">Cream Skin Cerapeptide Toner &amp; Moisturizer</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$32–$36</span></div>
+            <div class="product-ingredients-preview">Key: Cerapeptide Complex, White Leaf Tea Water, Meadowfoam Seed Oil</div>
+          </a>
+          <a class="product-card" href="/products/biodance-bio-collagen-real-deep-mask">
+            <div class="product-card-top">
+              <span class="product-brand">Biodance</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Bio-Collagen Real Deep Mask</div>
+            <div class="product-meta-line"><span>Mask &amp; Lip</span><span>·</span><span>$18–$22</span></div>
+            <div class="product-ingredients-preview">Key: Low-Molecular Collagen, Oligo Hyaluronic Acid, Galactomyces</div>
+          </a>
+          <a class="product-card" href="/products/medicube-zero-pore-pad-2">
+            <div class="product-card-top">
+              <span class="product-brand">Medicube</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Zero Pore Pad 2.0</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$22–$31</span></div>
+            <div class="product-ingredients-preview">Key: 4.5% Lactic Acid (AHA), 0.45% Salicylic Acid (BHA), White Willow Bark</div>
+          </a>
+          <a class="product-card" href="/products/medicube-collagen-night-wrapping-mask">
+            <div class="product-card-top">
+              <span class="product-brand">Medicube</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Collagen Night Wrapping Mask</div>
+            <div class="product-meta-line"><span>Mask &amp; Lip</span><span>·</span><span>$18–$24</span></div>
+            <div class="product-ingredients-preview">Key: Hydrolyzed Collagen, Niacinamide, Ceramide NP</div>
+          </a>
+          <a class="product-card" href="/products/medicube-pdrn-pink-peptide-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Medicube</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">PDRN Pink Peptide Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$26</span></div>
+            <div class="product-ingredients-preview">Key: Salmon DNA PDRN, 5-Peptide Complex, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/numbuzin-no-3-skin-softening-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Numbuzin</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">No.3 Skin Softening Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$26</span></div>
+            <div class="product-ingredients-preview">Key: 42% Bifida Ferment Lysate, 21% Galactomyces Ferment Filtrate, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/numbuzin-no-5-vitamin-concentrated-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Numbuzin</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">No.5+ Vitamin Concentrated Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$26</span></div>
+            <div class="product-ingredients-preview">Key: Glutathione, 5% Niacinamide, 4% Tranexamic Acid</div>
+          </a>
+          <a class="product-card" href="/products/round-lab-1025-dokdo-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Round Lab</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">1025 Dokdo Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$15–$20</span></div>
+            <div class="product-ingredients-preview">Key: Ulleungdo Deep Sea Water, Hatching EX-07 Enzymes, Panthenol</div>
+          </a>
+          <a class="product-card" href="/products/round-lab-1025-dokdo-cleanser">
+            <div class="product-card-top">
+              <span class="product-brand">Round Lab</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">1025 Dokdo Cleanser</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$12–$16</span></div>
+            <div class="product-ingredients-preview">Key: Deep Sea Water Minerals, Triple Hyaluronic Acid, Ceramide NP</div>
+          </a>
+          <a class="product-card" href="/products/beauty-of-joseon-glow-serum-propolis-niacinamide">
+            <div class="product-card-top">
+              <span class="product-brand">Beauty of Joseon</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Glow Serum: Propolis + Niacinamide</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$15–$17</span></div>
+            <div class="product-ingredients-preview">Key: 60% Propolis Extract, 2% Niacinamide, 0.5% BHA</div>
+          </a>
+          <a class="product-card" href="/products/beauty-of-joseon-dynasty-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Beauty of Joseon</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Dynasty Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$20–$24</span></div>
+            <div class="product-ingredients-preview">Key: 29% Rice Bran Water, 5% Ginseng Root Water, 2% Squalane</div>
+          </a>
+          <a class="product-card" href="/products/beauty-of-joseon-revive-eye-serum-ginseng-retinal">
+            <div class="product-card-top">
+              <span class="product-brand">Beauty of Joseon</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Revive Eye Serum: Ginseng + Retinal</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$15–$18</span></div>
+            <div class="product-ingredients-preview">Key: 10% Ginseng Root Extract, 2% Retinal Liposome, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/haruharu-wonder-black-rice-hyaluronic-toner-fragrance-free">
+            <div class="product-card-top">
+              <span class="product-brand">Haruharu Wonder</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Black Rice Hyaluronic Toner (Fragrance-Free)</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$14–$19</span></div>
+            <div class="product-ingredients-preview">Key: Fermented Black Rice, Bamboo Shoot Extract, Hyaluronic Acid</div>
+          </a>
+          <a class="product-card" href="/products/haruharu-wonder-black-rice-moisture-airyfit-sunscreen">
+            <div class="product-card-top">
+              <span class="product-brand">Haruharu Wonder</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Black Rice Moisture Airyfit Daily Sunscreen SPF50+</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$15–$20</span></div>
+            <div class="product-ingredients-preview">Key: Black Rice Oil, Ceramide NP, Heartleaf Extract</div>
+          </a>
+          <a class="product-card" href="/products/purito-mighty-bamboo-panthenol-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Purito</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Mighty Bamboo Panthenol Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$16–$21</span></div>
+            <div class="product-ingredients-preview">Key: 10% Panthenol, Damyang Bamboo Extract, Squalane</div>
+          </a>
+          <a class="product-card" href="/products/isntree-hyaluronic-acid-watery-sun-gel">
+            <div class="product-card-top">
+              <span class="product-brand">Isntree</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Hyaluronic Acid Watery Sun Gel SPF50+ PA++++</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$16–$22</span></div>
+            <div class="product-ingredients-preview">Key: 8 Types of Hyaluronic Acid, Centella Asiatica, Ceramide NP</div>
+          </a>
+          <a class="product-card" href="/products/isntree-green-tea-fresh-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Isntree</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">Green Tea Fresh Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$14–$18</span></div>
+            <div class="product-ingredients-preview">Key: 80% Jeju Green Tea Extract, Anti-Sebum P Complex, Centella Asiatica</div>
+          </a>
+          <a class="product-card" href="/products/cosrx-low-ph-good-morning-gel-cleanser">
+            <div class="product-card-top">
+              <span class="product-brand">COSRX</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Low pH Good Morning Gel Cleanser</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$11–$14</span></div>
+            <div class="product-ingredients-preview">Key: Tea Tree Oil, 0.5% Betaine Salicylate (BHA), Styrax Japonicus Extract</div>
+          </a>
+          <a class="product-card" href="/products/cosrx-the-6-peptide-skin-booster-serum">
+            <div class="product-card-top">
+              <span class="product-brand">COSRX</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">The 6 Peptide Skin Booster Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$25</span></div>
+            <div class="product-ingredients-preview">Key: 6 Multi-Peptide Complex, Niacinamide, Hyaluronic Acid</div>
+          </a>
+          <a class="product-card" href="/products/mixsoon-bean-essence">
+            <div class="product-card-top">
+              <span class="product-brand">Mixsoon</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Bean Essence</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$26–$35</span></div>
+            <div class="product-ingredients-preview">Key: Fermented Soybean, Fermented Pomegranate, Barley Seed</div>
+          </a>
+          <a class="product-card" href="/products/torriden-solid-in-ceramide-lip-essence">
+            <div class="product-card-top">
+              <span class="product-brand">Torriden</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Solid-In Ceramide Lip Essence</div>
+            <div class="product-meta-line"><span>Mask &amp; Lip</span><span>·</span><span>$9–$13</span></div>
+            <div class="product-ingredients-preview">Key: 5D Ceramide Complex, Jojoba Oil, Shea Butter</div>
+          </a>
+          <a class="product-card" href="/products/torriden-dive-in-soothing-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Torriden</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Dive-In Soothing Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$18–$24</span></div>
+            <div class="product-ingredients-preview">Key: 5D Hyaluronic Acid, Trehalose, Panthenol</div>
+          </a>
+          <a class="product-card" href="/products/tirtir-milk-skin-toner">
+            <div class="product-card-top">
+              <span class="product-brand">TirTir</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">Milk Skin Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$22–$28</span></div>
+            <div class="product-ingredients-preview">Key: Rice Bran Extract, Chamomile Flower, Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/im-from-rice-toner">
+            <div class="product-card-top">
+              <span class="product-brand">I&#39;m From</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Rice Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$22–$28</span></div>
+            <div class="product-ingredients-preview">Key: 77.78% Goami Rice Extract, Niacinamide, Adenosine</div>
+          </a>
+          <a class="product-card" href="/products/goodal-green-tangerine-vita-c-dark-spot-care-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Goodal</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Green Tangerine Vita-C Dark Spot Care Serum</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$20–$26</span></div>
+            <div class="product-ingredients-preview">Key: 70% Green Tangerine Extract, 4% Niacinamide, Arbutin</div>
+          </a>
+          <a class="product-card" href="/products/manyo-pure-cleansing-oil">
+            <div class="product-card-top">
+              <span class="product-brand">Ma:nyo</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Pure Cleansing Oil</div>
+            <div class="product-meta-line"><span>Cleanser</span><span>·</span><span>$20–$26</span></div>
+            <div class="product-ingredients-preview">Key: 14 Plant-Derived Oils, Argan Kernel Oil, Jojoba Oil</div>
+          </a>
+          <a class="product-card" href="/products/dr-althea-345-relief-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Dr.Althea</span>
+              <span class="viral-tag">TikTok Viral</span>
+            </div>
+            <div class="product-name">345 Relief Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$22–$28</span></div>
+            <div class="product-ingredients-preview">Key: Niacinamide, Panthenol, Prickly Pear Stem Extract</div>
+          </a>
+          <a class="product-card" href="/products/etude-soonjung-2x-barrier-intensive-cream">
+            <div class="product-card-top">
+              <span class="product-brand">Etude</span>
+              <span class="viral-tag">Reddit Holy Grail</span>
+            </div>
+            <div class="product-name">SoonJung 2x Barrier Intensive Cream</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$14–$19</span></div>
+            <div class="product-ingredients-preview">Key: Panthenol, Madecassoside, Sunflower Seed Oil</div>
+          </a>
+          <a class="product-card" href="/products/klairs-supple-preparation-unscented-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Klairs</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">Supple Preparation Unscented Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$18–$22</span></div>
+            <div class="product-ingredients-preview">Key: Centella Asiatica, Hyaluronic Acid, Beta-Glucan</div>
+          </a>
+          <a class="product-card" href="/products/some-by-mi-aha-bha-pha-30-days-miracle-toner">
+            <div class="product-card-top">
+              <span class="product-brand">Some By Mi</span>
+              <span class="viral-tag">Cult Classic</span>
+            </div>
+            <div class="product-name">AHA BHA PHA 30 Days Miracle Toner</div>
+            <div class="product-meta-line"><span>Toner &amp; Pad</span><span>·</span><span>$14–$18</span></div>
+            <div class="product-ingredients-preview">Key: Tea Tree Water 10,000ppm, AHA / BHA / PHA, 2% Niacinamide</div>
+          </a>
+          <a class="product-card" href="/products/dr-jart-cicapair-tiger-grass-color-correcting-treatment">
+            <div class="product-card-top">
+              <span class="product-brand">Dr.Jart+</span>
+              <span class="viral-tag">Sephora Bestseller</span>
+            </div>
+            <div class="product-name">Cicapair Tiger Grass Color Correcting Treatment</div>
+            <div class="product-meta-line"><span>Moisturizer</span><span>·</span><span>$25–$54</span></div>
+            <div class="product-ingredients-preview">Key: Centella Asiatica Complex, Niacinamide, Mineral UV Filters (Zinc/Titanium)</div>
+          </a>
+          <a class="product-card" href="/products/sulwhasoo-first-care-activating-serum">
+            <div class="product-card-top">
+              <span class="product-brand">Sulwhasoo</span>
+              <span class="viral-tag">Luxury Icon</span>
+            </div>
+            <div class="product-name">First Care Activating Serum VI</div>
+            <div class="product-meta-line"><span>Serum &amp; Essence</span><span>·</span><span>$60–$89</span></div>
+            <div class="product-ingredients-preview">Key: Fermented Ginseng (Lymphanax), Sulwhasoo Master Complex, Vitamin C Derivative</div>
+          </a>
+          <a class="product-card" href="/products/innisfree-daily-uv-defense-sunscreen">
+            <div class="product-card-top">
+              <span class="product-brand">Innisfree</span>
+              <span class="viral-tag">Sephora Bestseller</span>
+            </div>
+            <div class="product-name">Daily UV Defense Sunscreen SPF 36</div>
+            <div class="product-meta-line"><span>Sunscreen</span><span>·</span><span>$16–$18</span></div>
+            <div class="product-ingredients-preview">Key: Green Tea Extract, Centella Asiatica, Sunflower Seed Oil</div>
+          </a>
+          <a class="product-card" href="/products/romand-juicy-lasting-tint">
+            <div class="product-card-top">
+              <span class="product-brand">Rom&amp;nd</span>
+              <span class="viral-tag">Olive Young #1</span>
+            </div>
+            <div class="product-name">Juicy Lasting Tint</div>
+            <div class="product-meta-line"><span>Mask &amp; Lip</span><span>·</span><span>$11–$14</span></div>
+            <div class="product-ingredients-preview">Key: Fruit Extracts, Syrupy Gloss Polymers</div>
+          </a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-logo">rate<em>my</em>kbeauty<em>.</em>com</div>
+    <p>Independent, purchase-verified K-beauty reviews — no brand deals, ever.</p>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/products">Product Catalog</a>
+      <a href="/best/oily-skin">Best for Oily Skin</a>
+      <a href="/best/dry-skin">Best for Dry Skin</a>
+      <a href="/best/combination-skin">Best for Combination Skin</a>
+      <a href="/best/sensitive-skin">Best for Sensitive Skin</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+    </div>
+    <p style="margin-top:16px;font-size:12px;opacity:0.55;">© 2026 ratemykbeauty.com — Receipts are privately verified and never published.</p>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

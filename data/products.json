@@ -1,0 +1,907 @@
+[
+  {
+    "slug": "aestura-atobarrier365-gentle-foaming-cleanser",
+    "name": "Atobarrier365 Gentle Foaming Cleanser",
+    "brand": "Aestura",
+    "category": "Cleanser",
+    "priceRange": "$18–$24",
+    "size": "150ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Barrier repair", "Breakouts", "Sensitivity"],
+    "keyIngredients": ["Ceramide NP", "Glycerin", "Cholesterol", "Fatty Acids"],
+    "summary": "A low-pH, micro-bubble foaming cleanser formulated with Aestura's signature lipid complex to clear daily oil and sunscreen without stripping compromised skin barriers.",
+    "viralTag": "Derm Favorite",
+    "aliases": ["ATOBARRIER365 Gentle foaming cleanser", "Aestura Atobarrier 365 Cleanser", "Aestura Gentle Foaming Cleanser"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Aestura+Atobarrier365+Foaming+Cleanser" },
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Aestura+Atobarrier365" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Aestura+Atobarrier365+Gentle+Foaming+Cleanser" }
+    ]
+  },
+  {
+    "slug": "illiyoon-ceramide-ato-concentrate-cream",
+    "name": "Ceramide Ato Concentrate Cream",
+    "brand": "Illiyoon",
+    "category": "Moisturizer",
+    "priceRange": "$17–$25",
+    "size": "200ml",
+    "bestFor": ["Dry", "Combination", "Sensitive"],
+    "concerns": ["Barrier repair", "Dryness", "Sensitivity"],
+    "keyIngredients": ["Ceramide Skin Complex", "Perilla Ocymoides Seed Extract", "Squalane"],
+    "summary": "A fragrance-free barrier cream packed with encapsulated ceramide capsules that melt on contact, beloved for soothing flaky, retinoid-sensitized, or eczema-prone skin.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Illiyoon atocream", "Illiyoon Ato Cream", "Illiyoon Ceramide Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Illiyoon+Ceramide+Ato+Concentrate+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Illiyoon+Ceramide+Ato+Concentrate+Cream" },
+      { "name": "Amazon", "url": "https://www.amazon.com/s?k=Illiyoon+Ceramide+Ato+Concentrate+Cream" }
+    ]
+  },
+  {
+    "slug": "torriden-dive-in-hyaluronic-acid-serum",
+    "name": "Dive-In Low Molecular Hyaluronic Acid Serum",
+    "brand": "Torriden",
+    "category": "Serum & Essence",
+    "priceRange": "$18–$24",
+    "size": "50ml",
+    "bestFor": ["Dry", "Combination", "Oily", "Sensitive", "Normal"],
+    "concerns": ["Dryness", "Barrier repair", "Redness"],
+    "keyIngredients": ["5D Complex Hyaluronic Acid", "D-Panthenol", "Allantoin", "Madecassoside"],
+    "summary": "Korea's #1 Olive Young hydrating serum featuring five molecular weights of hyaluronic acid and panthenol for weightless, non-sticky plumping hydration.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Torriden Serum", "Torriden Dive In Serum", "Torriden Hyaluronic Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Torriden+Dive+In+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Torriden+Dive+In+Serum" },
+      { "name": "Amazon", "url": "https://www.amazon.com/s?k=Torriden+Dive+In+Hyaluronic+Acid+Serum" }
+    ]
+  },
+  {
+    "slug": "beauty-of-joseon-relief-sun-rice-probiotics",
+    "name": "Relief Sun: Rice + Probiotics SPF50+ PA++++",
+    "brand": "Beauty of Joseon",
+    "category": "Sunscreen",
+    "priceRange": "$15–$18",
+    "size": "50ml",
+    "bestFor": ["Dry", "Normal", "Combination", "Sensitive"],
+    "concerns": ["Dryness", "Dark spots", "Sensitivity"],
+    "keyIngredients": ["30% Rice Extract", "Grain Ferment Extracts", "Niacinamide", "Modern UV Filters"],
+    "summary": "A lightweight cream sunscreen with zero white cast and a natural satin-dewy finish that wears like a gentle daily moisturizer under makeup.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["BOJ Relief Sun", "Beauty of Joseon Sunscreen", "Relief Sun Rice Probiotics"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Beauty+of+Joseon+Relief+Sun" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Beauty+of+Joseon+Relief+Sun" },
+      { "name": "StyleKorean", "url": "https://www.stylekorean.com/search/Beauty+of+Joseon+Relief+Sun.html" }
+    ]
+  },
+  {
+    "slug": "cosrx-advanced-snail-96-mucin-power-essence",
+    "name": "Advanced Snail 96 Mucin Power Essence",
+    "brand": "COSRX",
+    "category": "Serum & Essence",
+    "priceRange": "$16–$25",
+    "size": "100ml",
+    "bestFor": ["Dry", "Combination", "Normal", "Sensitive"],
+    "concerns": ["Dryness", "Barrier repair", "Dark spots"],
+    "keyIngredients": ["96.3% Snail Secretion Filtrate", "Sodium Hyaluronate", "Panthenol", "Allantoin"],
+    "summary": "The iconic glass-skin essence designed to repair stressed skin, bounce back dehydration, and leave a luminous glow (note: patch-test if allergic to dust mites).",
+    "viralTag": "TikTok Viral",
+    "aliases": ["COSRX Snail Mucin", "COSRX Snail Mucin 96%", "Snail 96 Mucin Power Essence"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=COSRX+Snail+96+Mucin" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=COSRX+Snail+96+Mucin" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=COSRX+Advanced+Snail+96+Mucin+Power+Essence" }
+    ]
+  },
+  {
+    "slug": "round-lab-birch-juice-moisturizing-sunscreen",
+    "name": "Birch Juice Moisturizing Sunscreen SPF50+ PA++++",
+    "brand": "Round Lab",
+    "category": "Sunscreen",
+    "priceRange": "$20–$28",
+    "size": "50ml",
+    "bestFor": ["Combination", "Oily", "Dry", "Sensitive"],
+    "concerns": ["Dryness", "Redness", "Sensitivity"],
+    "keyIngredients": ["Inje Birch Sap", "Vita Hyaluronic Acid", "Niacinamide", "Adenosine"],
+    "summary": "A consistently top-ranked Korean daily SPF that blends in like a watery lotion with a breathable, non-greasy finish.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Round Lab Birch Sunscreen", "Birch Juice Sunscreen"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Round+Lab+Birch+Juice+Sunscreen" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Round+Lab+Birch+Juice+Sunscreen" },
+      { "name": "StyleKorean", "url": "https://www.stylekorean.com/search/Round+Lab+Birch+Juice+Sunscreen.html" }
+    ]
+  },
+  {
+    "slug": "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum",
+    "name": "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum",
+    "brand": "Skin1004",
+    "category": "Sunscreen",
+    "priceRange": "$14–$19",
+    "size": "50ml",
+    "bestFor": ["Oily", "Combination", "Sensitive", "Normal"],
+    "concerns": ["Redness", "Sensitivity", "Pores"],
+    "keyIngredients": ["Centella Asiatica Extract", "Hyaluronic Acid", "Niacinamide", "Green Tea"],
+    "summary": "An ultra-fluid serum sunscreen that vanishes without shine or eye sting, ideal for humid weather and oily or acne-prone skin.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Skin1004 Sun Serum", "Hyalu-Cica Sun Serum", "Skin1004 Sunscreen"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=SKIN1004+Hyalu-Cica+Water-Fit+Sun+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=SKIN1004+Hyalu-Cica+Water-Fit+Sun+Serum" },
+      { "name": "StyleKorean", "url": "https://www.stylekorean.com/search/SKIN1004+Hyalu-Cica.html" }
+    ]
+  },
+  {
+    "slug": "anua-heartleaf-77-soothing-toner",
+    "name": "Heartleaf 77% Soothing Toner",
+    "brand": "Anua",
+    "category": "Toner & Pad",
+    "priceRange": "$18–$23",
+    "size": "250ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Redness", "Breakouts", "Sensitivity"],
+    "keyIngredients": ["77% Houttuynia Cordata Extract", "Panthenol", "Betaine", "Centella Asiatica"],
+    "summary": "A viral watery soothing toner designed to calm redness and prep skin for serums without heaviness—frequently debated between hype and holy grail.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Anua Heartleaf Toner", "Anua 77 Toner", "Heartleaf 77 Soothing Toner"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=Anua+Heartleaf+77+Soothing+Toner" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Anua+Heartleaf+77+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Anua+Heartleaf+77+Soothing+Toner" }
+    ]
+  },
+  {
+    "slug": "anua-heartleaf-pore-control-cleansing-oil",
+    "name": "Heartleaf Pore Control Cleansing Oil",
+    "brand": "Anua",
+    "category": "Cleanser",
+    "priceRange": "$18–$22",
+    "size": "200ml",
+    "bestFor": ["Oily", "Combination", "Normal"],
+    "concerns": ["Pores", "Breakouts"],
+    "keyIngredients": ["Heartleaf Extract", "Jojoba Seed Oil", "Olive Fruit Oil", "Grape Seed Oil"],
+    "summary": "A fast-emulsifying oil cleanser marketed for sebaceous filaments and waterproof makeup—popular on TikTok, with polarizing results on acne-prone skin.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Anua Cleansing Oil", "Heartleaf Cleansing Oil"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=Anua+Heartleaf+Cleansing+Oil" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Anua+Heartleaf+Pore+Control+Cleansing+Oil" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Anua+Heartleaf+Pore+Control+Cleansing+Oil" }
+    ]
+  },
+  {
+    "slug": "anua-niacinamide-10-txa-4-serum",
+    "name": "Niacinamide 10% + TXA 4% Dark Spot Correcting Serum",
+    "brand": "Anua",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$24",
+    "size": "30ml",
+    "bestFor": ["Oily", "Combination", "Normal"],
+    "concerns": ["Dark spots", "Pores", "Breakouts"],
+    "keyIngredients": ["10% Niacinamide", "4% Tranexamic Acid", "2% Arbutin", "Ceramides"],
+    "summary": "A bright pink brightening serum combining high-strength niacinamide, tranexamic acid, and arbutin to fade post-acne hyperpigmentation.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Anua TXA Serum", "Anua Pink Serum", "Anua Niacinamide 10 TXA 4"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=Anua+Niacinamide+10+TXA+4" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Anua+Niacinamide+10+TXA+4" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Anua+Niacinamide+10+TXA+4+Serum" }
+    ]
+  },
+  {
+    "slug": "aestura-atobarrier365-cream",
+    "name": "Atobarrier365 Cream",
+    "brand": "Aestura",
+    "category": "Moisturizer",
+    "priceRange": "$28–$34",
+    "size": "80ml",
+    "bestFor": ["Dry", "Sensitive", "Combination"],
+    "concerns": ["Barrier repair", "Dryness", "Redness"],
+    "keyIngredients": ["DermaON Ceramide Capsules", "Cholesterol", "Fatty Acids", "Squalane"],
+    "summary": "A dermatologist-developed Korean pharmacy barrier moisturizer with visible lipid capsules that lock in moisture for up to 120 hours without irritation.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Aestura Cream", "Atobarrier 365 Cream", "Aestura Atobarrier365 Cream"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Aestura+Atobarrier365+Cream" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Aestura+Atobarrier365+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Aestura+Atobarrier365+Cream" }
+    ]
+  },
+  {
+    "slug": "skin1004-madagascar-centella-ampoule",
+    "name": "Madagascar Centella Ampoule",
+    "brand": "Skin1004",
+    "category": "Serum & Essence",
+    "priceRange": "$15–$22",
+    "size": "100ml",
+    "bestFor": ["Sensitive", "Oily", "Combination", "Dry"],
+    "concerns": ["Redness", "Sensitivity", "Barrier repair"],
+    "keyIngredients": ["100% Centella Asiatica Extract"],
+    "summary": "A single-ingredient minimalist ampoule that calms flare-ups, redness, and over-exfoliated skin with zero essential oils or fragrance.",
+    "viralTag": "Cult Classic",
+    "aliases": ["Skin1004 Centella Ampoule", "Madagascar Centella 100"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=SKIN1004+Madagascar+Centella+Ampoule" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=SKIN1004+Madagascar+Centella+Ampoule" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=SKIN1004+Madagascar+Centella+Ampoule" }
+    ]
+  },
+  {
+    "slug": "skin1004-madagascar-centella-light-cleansing-oil",
+    "name": "Madagascar Centella Light Cleansing Oil",
+    "brand": "Skin1004",
+    "category": "Cleanser",
+    "priceRange": "$16–$22",
+    "size": "200ml",
+    "bestFor": ["Oily", "Combination", "Sensitive", "Normal"],
+    "concerns": ["Pores", "Redness", "Breakouts"],
+    "keyIngredients": ["Centella Asiatica Extract", "Sunflower Seed Oil", "Jojoba Oil", "MCT Oil"],
+    "summary": "A featherlight first-step oil cleanser that rinses completely clean with water without leaving a cloudy film around the eyes.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Skin1004 Cleansing Oil", "Centella Light Cleansing Oil"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=SKIN1004+Light+Cleansing+Oil" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=SKIN1004+Light+Cleansing+Oil" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=SKIN1004+Madagascar+Centella+Light+Cleansing+Oil" }
+    ]
+  },
+  {
+    "slug": "laneige-lip-sleeping-mask",
+    "name": "Lip Sleeping Mask",
+    "brand": "Laneige",
+    "category": "Mask & Lip",
+    "priceRange": "$22–$24",
+    "size": "20g",
+    "bestFor": ["Dry", "Normal", "Combination", "Oily", "Sensitive"],
+    "concerns": ["Dryness"],
+    "keyIngredients": ["Berry Fruit Complex", "Shea Butter", "Murumuru Seed Butter", "Vitamin C"],
+    "summary": "A cushiony overnight lip balm mask that softens flaky lips overnight—a Sephora bestseller with loyal fans and vocal skeptics.",
+    "viralTag": "Sephora Bestseller",
+    "aliases": ["Laneige Lip Mask", "Laneige Berry Lip Sleeping Mask"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Laneige+Lip+Sleeping+Mask" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Laneige+Lip+Sleeping+Mask" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Laneige+Lip+Sleeping+Mask" }
+    ]
+  },
+  {
+    "slug": "laneige-cream-skin-cerapeptide-toner",
+    "name": "Cream Skin Cerapeptide Toner & Moisturizer",
+    "brand": "Laneige",
+    "category": "Toner & Pad",
+    "priceRange": "$32–$36",
+    "size": "170ml",
+    "bestFor": ["Dry", "Normal", "Sensitive", "Combination"],
+    "concerns": ["Dryness", "Barrier repair"],
+    "keyIngredients": ["Cerapeptide Complex", "White Leaf Tea Water", "Meadowfoam Seed Oil"],
+    "summary": "A milky two-in-one hybrid that packs the richness of a cream into a fluid toner layer for instant bounce and glow.",
+    "viralTag": "Sephora Bestseller",
+    "aliases": ["Laneige Cream Skin", "Laneige Milky Toner"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Laneige+Cream+Skin+Toner" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Laneige+Cream+Skin" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Laneige+Cream+Skin+Cerapeptide+Toner" }
+    ]
+  },
+  {
+    "slug": "biodance-bio-collagen-real-deep-mask",
+    "name": "Bio-Collagen Real Deep Mask",
+    "brand": "Biodance",
+    "category": "Mask & Lip",
+    "priceRange": "$18–$22",
+    "size": "4 Sheets",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Pores", "Aging"],
+    "keyIngredients": ["Low-Molecular Collagen", "Oligo Hyaluronic Acid", "Galactomyces", "Niacinamide"],
+    "summary": "The viral overnight hydrogel mask that turns completely transparent after 3–4 hours as its essence absorbs into skin.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Biodance Collagen Mask", "Biodance Overnight Mask"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Biodance+Bio-Collagen+Real+Deep+Mask" },
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Biodance+Bio-Collagen+Mask" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Biodance+Bio-Collagen+Real+Deep+Mask" }
+    ]
+  },
+  {
+    "slug": "medicube-zero-pore-pad-2",
+    "name": "Zero Pore Pad 2.0",
+    "brand": "Medicube",
+    "category": "Toner & Pad",
+    "priceRange": "$22–$31",
+    "size": "70 Pads",
+    "bestFor": ["Oily", "Combination"],
+    "concerns": ["Pores", "Breakouts"],
+    "keyIngredients": ["4.5% Lactic Acid (AHA)", "0.45% Salicylic Acid (BHA)", "White Willow Bark"],
+    "summary": "Dual-textured exfoliating toner pads soaked in AHA/BHA to sweep away dead skin, control excess sebum, and refine congested pores.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Medicube Zero Pore Pads", "Medicube Pore Pad"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Medicube+Zero+Pore+Pad" },
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=Medicube+Zero+Pore+Pad" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Medicube+Zero+Pore+Pad+2.0" }
+    ]
+  },
+  {
+    "slug": "medicube-collagen-night-wrapping-mask",
+    "name": "Collagen Night Wrapping Mask",
+    "brand": "Medicube",
+    "category": "Mask & Lip",
+    "priceRange": "$18–$24",
+    "size": "75ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Aging"],
+    "keyIngredients": ["Hydrolyzed Collagen", "Niacinamide", "Ceramide NP", "Glycerin"],
+    "summary": "A peel-off overnight wrapping film designed to lock in evening serums and boost morning elasticity and glass-skin sheen.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Medicube Wrapping Mask", "Medicube Collagen Peel Off Mask"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Medicube+Collagen+Night+Wrapping+Mask" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Medicube+Collagen+Night+Wrapping+Mask" }
+    ]
+  },
+  {
+    "slug": "medicube-pdrn-pink-peptide-serum",
+    "name": "PDRN Pink Peptide Serum",
+    "brand": "Medicube",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$26",
+    "size": "30ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dark spots", "Aging", "Barrier repair"],
+    "keyIngredients": ["Salmon DNA PDRN", "5-Peptide Complex", "Niacinamide", "Adenosine"],
+    "summary": "A trending pink peptide serum targeting uneven tone, bounce, and post-blemish marks with salmon-derived PDRN.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Medicube PDRN Serum", "Medicube Pink Peptide Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Medicube+PDRN+Pink+Peptide+Serum" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Medicube+PDRN+Pink+Peptide+Serum" }
+    ]
+  },
+  {
+    "slug": "numbuzin-no-3-skin-softening-serum",
+    "name": "No.3 Skin Softening Serum",
+    "brand": "Numbuzin",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$26",
+    "size": "50ml",
+    "bestFor": ["Combination", "Oily", "Normal"],
+    "concerns": ["Pores", "Aging", "Dark spots"],
+    "keyIngredients": ["42% Bifida Ferment Lysate", "21% Galactomyces Ferment Filtrate", "Niacinamide"],
+    "summary": "A fermented texture-refining serum praised as an accessible Korean alternative to luxury ferment essences for bumpy, dull skin.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Numbuzin No 3 Serum", "Numbuzin 3 Skin Softening Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Numbuzin+No.3+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Numbuzin+No.3+Skin+Softening+Serum" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Numbuzin+No+3+Skin+Softening+Serum" }
+    ]
+  },
+  {
+    "slug": "numbuzin-no-5-vitamin-concentrated-serum",
+    "name": "No.5+ Vitamin Concentrated Serum",
+    "brand": "Numbuzin",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$26",
+    "size": "30ml",
+    "bestFor": ["Normal", "Combination", "Dry", "Oily"],
+    "concerns": ["Dark spots", "Aging"],
+    "keyIngredients": ["Glutathione", "5% Niacinamide", "4% Tranexamic Acid", "Vitamin C Derivatives"],
+    "summary": "A gentle antioxidant brightening serum that targets dark spots and dullness without the sting of pure L-ascorbic acid.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Numbuzin No 5 Serum", "Numbuzin Glutathione Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Numbuzin+No.5+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Numbuzin+No.5+Vitamin+Concentrated+Serum" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Numbuzin+No+5+Vitamin+Concentrated+Serum" }
+    ]
+  },
+  {
+    "slug": "round-lab-1025-dokdo-toner",
+    "name": "1025 Dokdo Toner",
+    "brand": "Round Lab",
+    "category": "Toner & Pad",
+    "priceRange": "$15–$20",
+    "size": "200ml",
+    "bestFor": ["Sensitive", "Oily", "Combination", "Normal"],
+    "concerns": ["Sensitivity", "Pores", "Redness"],
+    "keyIngredients": ["Ulleungdo Deep Sea Water", "Hatching EX-07 Enzymes", "Panthenol", "Allantoin"],
+    "summary": "A crisp, fragrance-free watery toner using mild protease enzymes instead of harsh acids for effortless everyday skin smoothing.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Round Lab Dokdo Toner", "1025 Dokdo Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Round+Lab+1025+Dokdo+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Round+Lab+1025+Dokdo+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Round+Lab+1025+Dokdo+Toner" }
+    ]
+  },
+  {
+    "slug": "round-lab-1025-dokdo-cleanser",
+    "name": "1025 Dokdo Cleanser",
+    "brand": "Round Lab",
+    "category": "Cleanser",
+    "priceRange": "$12–$16",
+    "size": "150ml",
+    "bestFor": ["Combination", "Oily", "Normal", "Sensitive"],
+    "concerns": ["Sensitivity", "Barrier repair"],
+    "keyIngredients": ["Deep Sea Water Minerals", "Triple Hyaluronic Acid", "Ceramide NP", "Panthenol"],
+    "summary": "A rich whipped-cream low-pH cleanser that removes fine dust and residue while leaving skin soft and comfortable.",
+    "viralTag": "Cult Classic",
+    "aliases": ["Round Lab Dokdo Cleanser", "Dokdo Cleanser"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Round+Lab+1025+Dokdo+Cleanser" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Round+Lab+1025+Dokdo+Cleanser" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Round+Lab+1025+Dokdo+Cleanser" }
+    ]
+  },
+  {
+    "slug": "beauty-of-joseon-glow-serum-propolis-niacinamide",
+    "name": "Glow Serum: Propolis + Niacinamide",
+    "brand": "Beauty of Joseon",
+    "category": "Serum & Essence",
+    "priceRange": "$15–$17",
+    "size": "30ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Breakouts", "Pores", "Redness"],
+    "keyIngredients": ["60% Propolis Extract", "2% Niacinamide", "0.5% BHA", "Tamanu Oil"],
+    "summary": "A honey-like soothing glow serum pairing anti-inflammatory propolis with gentle 2% niacinamide for calm, luminous skin.",
+    "viralTag": "Cult Classic",
+    "aliases": ["BOJ Glow Serum", "Beauty of Joseon Propolis Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Beauty+of+Joseon+Glow+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Beauty+of+Joseon+Glow+Serum" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Beauty+of+Joseon+Glow+Serum" }
+    ]
+  },
+  {
+    "slug": "beauty-of-joseon-dynasty-cream",
+    "name": "Dynasty Cream",
+    "brand": "Beauty of Joseon",
+    "category": "Moisturizer",
+    "priceRange": "$20–$24",
+    "size": "50ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Aging", "Barrier repair"],
+    "keyIngredients": ["29% Rice Bran Water", "5% Ginseng Root Water", "2% Squalane", "2% Niacinamide"],
+    "summary": "A bouncy, dewy heritage moisturizer infused with rice bran and ginseng that creates a plump glow under sunscreen and makeup.",
+    "viralTag": "Cult Classic",
+    "aliases": ["BOJ Dynasty Cream", "Beauty of Joseon Moisturizer"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Beauty+of+Joseon+Dynasty+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Beauty+of+Joseon+Dynasty+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Beauty+of+Joseon+Dynasty+Cream" }
+    ]
+  },
+  {
+    "slug": "beauty-of-joseon-revive-eye-serum-ginseng-retinal",
+    "name": "Revive Eye Serum: Ginseng + Retinal",
+    "brand": "Beauty of Joseon",
+    "category": "Serum & Essence",
+    "priceRange": "$15–$18",
+    "size": "30ml",
+    "bestFor": ["Dry", "Normal", "Combination", "Sensitive"],
+    "concerns": ["Aging", "Dark spots"],
+    "keyIngredients": ["10% Ginseng Root Extract", "2% Retinal Liposome", "Niacinamide"],
+    "summary": "A gentle encapsulated retinal eye cream that targets fine lines and crepiness without typical retinoid dryness.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["BOJ Eye Serum", "Beauty of Joseon Retinal Eye Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Beauty+of+Joseon+Revive+Eye+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Beauty+of+Joseon+Revive+Eye+Serum" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Beauty+of+Joseon+Revive+Eye+Serum" }
+    ]
+  },
+  {
+    "slug": "haruharu-wonder-black-rice-hyaluronic-toner-fragrance-free",
+    "name": "Black Rice Hyaluronic Toner (Fragrance-Free)",
+    "brand": "Haruharu Wonder",
+    "category": "Toner & Pad",
+    "priceRange": "$14–$19",
+    "size": "150ml",
+    "bestFor": ["Sensitive", "Dry", "Combination", "Normal"],
+    "concerns": ["Dryness", "Sensitivity", "Barrier repair"],
+    "keyIngredients": ["Fermented Black Rice", "Bamboo Shoot Extract", "Hyaluronic Acid", "Beta-Glucan"],
+    "summary": "A slightly viscous, antioxidant-rich hydrating toner without essential oils—famous for layering smoothly for bouncy skin.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Haruharu Black Rice Toner", "Haruharu Wonder Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Haruharu+Wonder+Black+Rice+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Haruharu+Wonder+Black+Rice+Hyaluronic+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Haruharu+Wonder+Black+Rice+Hyaluronic+Toner+Fragrance+Free" }
+    ]
+  },
+  {
+    "slug": "haruharu-wonder-black-rice-moisture-airyfit-sunscreen",
+    "name": "Black Rice Moisture Airyfit Daily Sunscreen SPF50+",
+    "brand": "Haruharu Wonder",
+    "category": "Sunscreen",
+    "priceRange": "$15–$20",
+    "size": "50ml",
+    "bestFor": ["Oily", "Combination", "Normal", "Sensitive"],
+    "concerns": ["Pores", "Sensitivity", "Dryness"],
+    "keyIngredients": ["Black Rice Oil", "Ceramide NP", "Heartleaf Extract", "Niacinamide"],
+    "summary": "A velvet-matte yellow-tube sunscreen loved by shoppers who want modern Korean UV filters without an overly shiny finish.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Haruharu Yellow Sunscreen", "Haruharu Airyfit Sunscreen"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Haruharu+Wonder+Airyfit+Sunscreen" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Haruharu+Wonder+Black+Rice+Moisture+Airyfit+Sunscreen" }
+    ]
+  },
+  {
+    "slug": "purito-mighty-bamboo-panthenol-cream",
+    "name": "Mighty Bamboo Panthenol Cream",
+    "brand": "Purito",
+    "category": "Moisturizer",
+    "priceRange": "$16–$21",
+    "size": "100ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Barrier repair", "Redness", "Breakouts"],
+    "keyIngredients": ["10% Panthenol", "Damyang Bamboo Extract", "Squalane", "Niacinamide"],
+    "summary": "A lightweight gel-cream barrier moisturizer with 10% panthenol that repairs irritation without clogging oily or acne-prone pores.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Purito B5 Panthenol Cream", "Purito Mighty Bamboo Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Purito+Mighty+Bamboo+Panthenol+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Purito+Mighty+Bamboo+Panthenol+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Purito+Mighty+Bamboo+Panthenol+Cream" }
+    ]
+  },
+  {
+    "slug": "isntree-hyaluronic-acid-watery-sun-gel",
+    "name": "Hyaluronic Acid Watery Sun Gel SPF50+ PA++++",
+    "brand": "Isntree",
+    "category": "Sunscreen",
+    "priceRange": "$16–$22",
+    "size": "50ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Barrier repair"],
+    "keyIngredients": ["8 Types of Hyaluronic Acid", "Centella Asiatica", "Ceramide NP", "Astaxanthin"],
+    "summary": "A juicy, serum-like sun gel that delivers deep hydration and a luminous glass-skin glow with zero white cast.",
+    "viralTag": "Cult Classic",
+    "aliases": ["Isntree Watery Sun Gel", "Isntree Sunscreen"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Isntree+Hyaluronic+Acid+Watery+Sun+Gel" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Isntree+Hyaluronic+Acid+Watery+Sun+Gel" }
+    ]
+  },
+  {
+    "slug": "isntree-green-tea-fresh-toner",
+    "name": "Green Tea Fresh Toner",
+    "brand": "Isntree",
+    "category": "Toner & Pad",
+    "priceRange": "$14–$18",
+    "size": "200ml",
+    "bestFor": ["Oily", "Combination"],
+    "concerns": ["Pores", "Breakouts", "Redness"],
+    "keyIngredients": ["80% Jeju Green Tea Extract", "Anti-Sebum P Complex", "Centella Asiatica"],
+    "summary": "An antioxidant-rich brown-tinted watery toner that visibly reduces midday oiliness and calms heated, congested skin.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Isntree Green Tea Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Isntree+Green+Tea+Fresh+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Isntree+Green+Tea+Fresh+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Isntree+Green+Tea+Fresh+Toner" }
+    ]
+  },
+  {
+    "slug": "cosrx-low-ph-good-morning-gel-cleanser",
+    "name": "Low pH Good Morning Gel Cleanser",
+    "brand": "COSRX",
+    "category": "Cleanser",
+    "priceRange": "$11–$14",
+    "size": "150ml",
+    "bestFor": ["Oily", "Combination"],
+    "concerns": ["Breakouts", "Pores"],
+    "keyIngredients": ["Tea Tree Oil", "0.5% Betaine Salicylate (BHA)", "Styrax Japonicus Extract"],
+    "summary": "A budget-friendly mild acidic gel cleanser with subtle tea tree freshness—a longtime staple for oily skin, though potentially drying on dry types.",
+    "viralTag": "Cult Classic",
+    "aliases": ["COSRX Good Morning Cleanser", "COSRX Low pH Cleanser"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=COSRX+Low+pH+Good+Morning+Gel+Cleanser" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=COSRX+Low+pH+Good+Morning+Gel+Cleanser" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=COSRX+Low+pH+Good+Morning+Gel+Cleanser" }
+    ]
+  },
+  {
+    "slug": "cosrx-the-6-peptide-skin-booster-serum",
+    "name": "The 6 Peptide Skin Booster Serum",
+    "brand": "COSRX",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$25",
+    "size": "150ml",
+    "bestFor": ["Oily", "Combination", "Dry", "Normal", "Sensitive"],
+    "concerns": ["Aging", "Pores", "Barrier repair"],
+    "keyIngredients": ["6 Multi-Peptide Complex", "Niacinamide", "Hyaluronic Acid", "Allantoin"],
+    "summary": "A huge 150ml watery first-step peptide essence that layers effortlessly under actives to support firmness, smoothness, and hydration.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["COSRX 6 Peptide Booster", "COSRX Peptide Serum"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=COSRX+6+Peptide+Skin+Booster" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=COSRX+6+Peptide+Skin+Booster" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=COSRX+6+Peptide+Skin+Booster+Serum" }
+    ]
+  },
+  {
+    "slug": "mixsoon-bean-essence",
+    "name": "Bean Essence",
+    "brand": "Mixsoon",
+    "category": "Serum & Essence",
+    "priceRange": "$26–$35",
+    "size": "50ml",
+    "bestFor": ["Dry", "Combination", "Sensitive", "Normal"],
+    "concerns": ["Pores", "Dryness", "Barrier repair"],
+    "keyIngredients": ["Fermented Soybean", "Fermented Pomegranate", "Barley Seed", "Pear Juice"],
+    "summary": "A vegan fermented essence used two ways: patted in for deep hydration, or massaged in circular motions to gently lift away dead skin buildup.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Mixsoon Bean Essence"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Mixsoon+Bean+Essence" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Mixsoon+Bean+Essence" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Mixsoon+Bean+Essence" }
+    ]
+  },
+  {
+    "slug": "torriden-solid-in-ceramide-lip-essence",
+    "name": "Solid-In Ceramide Lip Essence",
+    "brand": "Torriden",
+    "category": "Mask & Lip",
+    "priceRange": "$9–$13",
+    "size": "11ml",
+    "bestFor": ["Dry", "Sensitive", "Normal", "Combination", "Oily"],
+    "concerns": ["Dryness", "Barrier repair"],
+    "keyIngredients": ["5D Ceramide Complex", "Jojoba Oil", "Shea Butter", "Fuligo Wax"],
+    "summary": "A thick, unscented Korean drugstore lip treatment that outperforms pricey lip masks for severely chapped lips.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Torriden Lip Essence", "Torriden Yellow Lip Balm"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Torriden+Solid-In+Ceramide+Lip+Essence" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Torriden+Solid-In+Ceramide+Lip+Essence" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Torriden+Solid+In+Ceramide+Lip+Essence" }
+    ]
+  },
+  {
+    "slug": "torriden-dive-in-soothing-cream",
+    "name": "Dive-In Soothing Cream",
+    "brand": "Torriden",
+    "category": "Moisturizer",
+    "priceRange": "$18–$24",
+    "size": "100ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Dryness", "Redness", "Pores"],
+    "keyIngredients": ["5D Hyaluronic Acid", "Trehalose", "Panthenol", "Allantoin"],
+    "summary": "A cooling, bouncy blue gel moisturizer that floods dehydrated oily skin with water without any heavy occlusive sheen.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Torriden Soothing Cream", "Torriden Gel Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Torriden+Dive+In+Soothing+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Torriden+Dive+In+Soothing+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Torriden+Dive+In+Soothing+Cream" }
+    ]
+  },
+  {
+    "slug": "tirtir-milk-skin-toner",
+    "name": "Milk Skin Toner",
+    "brand": "TirTir",
+    "category": "Toner & Pad",
+    "priceRange": "$22–$28",
+    "size": "150ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Barrier repair", "Dark spots"],
+    "keyIngredients": ["Rice Bran Extract", "Chamomile Flower", "Niacinamide", "Ceramide NP"],
+    "summary": "A rich, cushiony milky toner crafted for instant glass-skin luminosity and deep barrier comfort.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["TirTir Milk Toner", "TirTir Milky Toner"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=TIRTIR+Milk+Skin+Toner" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Milk+Skin+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=TIRTIR+Milk+Skin+Toner" }
+    ]
+  },
+  {
+    "slug": "im-from-rice-toner",
+    "name": "Rice Toner",
+    "brand": "I'm From",
+    "category": "Toner & Pad",
+    "priceRange": "$22–$28",
+    "size": "150ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Dryness", "Dark spots", "Barrier repair"],
+    "keyIngredients": ["77.78% Goami Rice Extract", "Niacinamide", "Adenosine"],
+    "summary": "A bi-phase shake-to-mix milky rice toner celebrated for softening rough texture and brightening dull winter skin.",
+    "viralTag": "Cult Classic",
+    "aliases": ["I'm From Rice Toner", "Im From Rice Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=I%27m+From+Rice+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=I%27m+From+Rice+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Im+From+Rice+Toner" }
+    ]
+  },
+  {
+    "slug": "goodal-green-tangerine-vita-c-dark-spot-care-serum",
+    "name": "Green Tangerine Vita-C Dark Spot Care Serum",
+    "brand": "Goodal",
+    "category": "Serum & Essence",
+    "priceRange": "$20–$26",
+    "size": "40ml",
+    "bestFor": ["Normal", "Combination", "Oily", "Dry"],
+    "concerns": ["Dark spots", "Aging"],
+    "keyIngredients": ["70% Green Tangerine Extract", "4% Niacinamide", "Arbutin", "Vitamin C Derivative"],
+    "summary": "A gentle gel vitamin C serum that brightens dullness and early sun spots without stinging sensitive skin.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Goodal Vita C Serum", "Goodal Dark Spot Serum"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Goodal+Green+Tangerine+Vita+C+Serum" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Goodal+Green+Tangerine+Vita+C" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Goodal+Green+Tangerine+Vita+C+Dark+Spot+Serum" }
+    ]
+  },
+  {
+    "slug": "manyo-pure-cleansing-oil",
+    "name": "Pure Cleansing Oil",
+    "brand": "Ma:nyo",
+    "category": "Cleanser",
+    "priceRange": "$20–$26",
+    "size": "200ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Pores", "Dryness"],
+    "keyIngredients": ["14 Plant-Derived Oils", "Argan Kernel Oil", "Jojoba Oil", "Rice Bran Oil"],
+    "summary": "Korea's perennial #1 cleansing oil that melts stubborn SPF and waterproof mascara while keeping skin supple.",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Manyo Cleansing Oil", "Ma:nyo Pure Cleansing Oil"],
+    "retailers": [
+      { "name": "Ulta", "url": "https://www.ulta.com/search?search=manyo+Pure+Cleansing+Oil" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=manyo+Pure+Cleansing+Oil" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=manyo+Pure+Cleansing+Oil" }
+    ]
+  },
+  {
+    "slug": "dr-althea-345-relief-cream",
+    "name": "345 Relief Cream",
+    "brand": "Dr.Althea",
+    "category": "Moisturizer",
+    "priceRange": "$22–$28",
+    "size": "50ml",
+    "bestFor": ["Oily", "Combination", "Sensitive"],
+    "concerns": ["Breakouts", "Redness", "Dark spots"],
+    "keyIngredients": ["Niacinamide", "Panthenol", "Prickly Pear Stem Extract", "Resveratrol", "Centella"],
+    "summary": "A viral post-blemish recovery gel-cream balancing soothing barrier care with gentle brightening for acne-prone skin.",
+    "viralTag": "TikTok Viral",
+    "aliases": ["Dr Althea 345 Cream", "Dr.Althea 345 Relief Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Dr.Althea+345+Relief+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Dr.Althea+345+Relief+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Dr+Althea+345+Relief+Cream" }
+    ]
+  },
+  {
+    "slug": "etude-soonjung-2x-barrier-intensive-cream",
+    "name": "SoonJung 2x Barrier Intensive Cream",
+    "brand": "Etude",
+    "category": "Moisturizer",
+    "priceRange": "$14–$19",
+    "size": "60ml",
+    "bestFor": ["Sensitive", "Dry", "Combination"],
+    "concerns": ["Sensitivity", "Barrier repair", "Redness"],
+    "keyIngredients": ["Panthenol", "Madecassoside", "Sunflower Seed Oil", "Shea Butter"],
+    "summary": "A minimalist, fragrance-free sensitive-skin staple that cushions reactive skin without clogging or stinging.",
+    "viralTag": "Reddit Holy Grail",
+    "aliases": ["Etude House SoonJung Cream", "SoonJung 2x Barrier Cream"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Etude+SoonJung+2x+Barrier+Intensive+Cream" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Etude+SoonJung+2x+Barrier+Intensive+Cream" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=ETUDE+SoonJung+2x+Barrier+Intensive+Cream" }
+    ]
+  },
+  {
+    "slug": "klairs-supple-preparation-unscented-toner",
+    "name": "Supple Preparation Unscented Toner",
+    "brand": "Klairs",
+    "category": "Toner & Pad",
+    "priceRange": "$18–$22",
+    "size": "180ml",
+    "bestFor": ["Sensitive", "Dry", "Normal", "Combination"],
+    "concerns": ["Sensitivity", "Dryness", "Redness"],
+    "keyIngredients": ["Centella Asiatica", "Hyaluronic Acid", "Beta-Glucan", "Licorice Root"],
+    "summary": "An essential-oil-free silky hydrating toner that balances pH and calms tightness right after cleansing.",
+    "viralTag": "Cult Classic",
+    "aliases": ["Klairs Unscented Toner", "Dear Klairs Supple Preparation Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Klairs+Supple+Preparation+Unscented+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Klairs+Supple+Preparation+Unscented+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Klairs+Supple+Preparation+Unscented+Toner" }
+    ]
+  },
+  {
+    "slug": "some-by-mi-aha-bha-pha-30-days-miracle-toner",
+    "name": "AHA BHA PHA 30 Days Miracle Toner",
+    "brand": "Some By Mi",
+    "category": "Toner & Pad",
+    "priceRange": "$14–$18",
+    "size": "150ml",
+    "bestFor": ["Oily", "Combination"],
+    "concerns": ["Breakouts", "Pores"],
+    "keyIngredients": ["Tea Tree Water 10,000ppm", "AHA / BHA / PHA", "2% Niacinamide"],
+    "summary": "A triple-acid clarifying toner aimed at stubborn congestion and whiteheads—effective for resilient oily skin, though peppermint/tea tree can tingle.",
+    "viralTag": "Cult Classic",
+    "aliases": ["Some By Mi Miracle Toner", "30 Days Miracle Toner"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Some+By+Mi+Miracle+Toner" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=Some+By+Mi+30+Days+Miracle+Toner" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Some+By+Mi+AHA+BHA+PHA+30+Days+Miracle+Toner" }
+    ]
+  },
+  {
+    "slug": "dr-jart-cicapair-tiger-grass-color-correcting-treatment",
+    "name": "Cicapair Tiger Grass Color Correcting Treatment",
+    "brand": "Dr.Jart+",
+    "category": "Moisturizer",
+    "priceRange": "$25–$54",
+    "size": "50ml",
+    "bestFor": ["Sensitive", "Normal", "Combination"],
+    "concerns": ["Redness", "Sensitivity"],
+    "keyIngredients": ["Centella Asiatica Complex", "Niacinamide", "Mineral UV Filters (Zinc/Titanium)"],
+    "summary": "A green-to-beige neutralizing cream that tones down visible facial redness on light-to-medium skin tones in one step.",
+    "viralTag": "Sephora Bestseller",
+    "aliases": ["Dr Jart Cicapair", "Tiger Grass Color Correcting Treatment"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Dr.+Jart+Cicapair+Color+Correcting" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Dr+Jart+Cicapair+Color+Correcting+Treatment" }
+    ]
+  },
+  {
+    "slug": "sulwhasoo-first-care-activating-serum",
+    "name": "First Care Activating Serum VI",
+    "brand": "Sulwhasoo",
+    "category": "Serum & Essence",
+    "priceRange": "$60–$89",
+    "size": "60ml",
+    "bestFor": ["Dry", "Normal", "Combination"],
+    "concerns": ["Aging", "Barrier repair", "Dryness"],
+    "keyIngredients": ["Fermented Ginseng (Lymphanax)", "Sulwhasoo Master Complex", "Vitamin C Derivative"],
+    "summary": "Korea's iconic luxury herbal first-step serum designed to boost absorption of your entire routine and strengthen aging skin.",
+    "viralTag": "Luxury Icon",
+    "aliases": ["Sulwhasoo First Care Serum", "First Care Activating Serum"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Sulwhasoo+First+Care+Activating+Serum" },
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=Sulwhasoo+First+Care+Activating+Serum" }
+    ]
+  },
+  {
+    "slug": "innisfree-daily-uv-defense-sunscreen",
+    "name": "Daily UV Defense Sunscreen SPF 36",
+    "brand": "Innisfree",
+    "category": "Sunscreen",
+    "priceRange": "$16–$18",
+    "size": "50ml",
+    "bestFor": ["Normal", "Combination", "Dry", "Oily"],
+    "concerns": ["Dryness", "Redness"],
+    "keyIngredients": ["Green Tea Extract", "Centella Asiatica", "Sunflower Seed Oil"],
+    "summary": "An affordable US-available K-beauty chemical sunscreen sold at Sephora with an invisible finish and fresh hydration.",
+    "viralTag": "Sephora Bestseller",
+    "aliases": ["Innisfree Daily UV Sunscreen", "Innisfree Sunscreen"],
+    "retailers": [
+      { "name": "Sephora", "url": "https://www.sephora.com/search?keyword=Innisfree+Daily+UV+Defense+Sunscreen" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=Innisfree+Daily+UV+Defense+Sunscreen" }
+    ]
+  },
+  {
+    "slug": "romand-juicy-lasting-tint",
+    "name": "Juicy Lasting Tint",
+    "brand": "Rom&nd",
+    "category": "Mask & Lip",
+    "priceRange": "$11–$14",
+    "size": "5.5g",
+    "bestFor": ["Normal", "Dry", "Combination", "Oily", "Sensitive"],
+    "concerns": ["Dryness"],
+    "keyIngredients": ["Fruit Extracts", "Syrupy Gloss Polymers"],
+    "summary": "A glossy, fruit-syrup Korean lip tint that leaves an even stain long after the glass-like shine wears down (Figfig & Jujube are cult shades).",
+    "viralTag": "Olive Young #1",
+    "aliases": ["Romand Lip Tint", "Rom&nd Juicy Lasting Tint"],
+    "retailers": [
+      { "name": "Olive Young Global", "url": "https://global.oliveyoung.com/display/search?query=rom%26nd+Juicy+Lasting+Tint" },
+      { "name": "YesStyle", "url": "https://www.yesstyle.com/en/list.html?q=romand+Juicy+Lasting+Tint" },
+      { "name": "Amazon Brand Store", "url": "https://www.amazon.com/s?k=romand+Juicy+Lasting+Tint" }
+    ]
+  }
+]
